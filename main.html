@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Amazon Clone</title>
+
+    <!-- Correct CSS link -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Optional page-level styles -->
+    <style>
+      body {
+        background-color: #e0f7fa;
+      }
+      .product-card {
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin: 10px;
+        display: inline-block;
+      }
+    </style>
+  </head>
+<body>
+  <h1>Amazon Clone</h1>
+
+  <div class="cart-container">
+           <img src="images/icons/cart-icon.png" id="cart-icon" />
+    <span id="cart-count" class="cart-count">0</span>
+    <span class="cart-label">Cart</span>
+  </div>
+
+  <div class="cart-display"></div> <!-- Use this for product list -->
+
+  <div class="total-container"></div>
+  <div id="products-container"></div>
+
+  <script type="module" src="main.js"></script>
+</body>
+
+</html>
